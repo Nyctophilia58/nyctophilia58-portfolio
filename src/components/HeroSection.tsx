@@ -1,5 +1,6 @@
 import { Mail, ChevronDown } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "./icons";
+import profileImg from "@/assets/profile.jpg";
 
 const socials = [
   { icon: GithubIcon, href: "https://github.com/ananna", label: "GitHub" },
@@ -14,7 +15,8 @@ const HeroSection = () => {
       <div className="absolute bottom-1/4 -right-32 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
 
       <div className="section-container relative z-10">
-        <div className="max-w-2xl">
+        <div className="flex flex-col-reverse md:flex-row items-center gap-12 md:gap-16">
+          <div className="max-w-2xl flex-1">
           <p className="text-primary font-medium mb-4 animate-fade-in-up">
             Hi, my name is
           </p>
