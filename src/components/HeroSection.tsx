@@ -2,7 +2,7 @@ import { Mail, ChevronDown } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "./icons";
 
 const socials = [
-  { icon: GithubIcon, href: "https://github.com/ananna", label: "GitHub" },
+  { icon: GithubIcon, href: "https://github.com/Nyctophilia58", label: "GitHub" },
   { icon: LinkedinIcon, href: "https://linkedin.com/in/ananna", label: "LinkedIn" },
   { icon: () => <Mail size={22} />, href: "mailto:ananna@email.com", label: "Email" },
 ];
