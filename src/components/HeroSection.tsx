@@ -51,8 +51,20 @@ const HeroSection = () => {
                   <Icon size={22} />
                 </a>
               ))}
+          </div>
+
+          {/* Profile Photo */}
+          <div className="flex-shrink-0 animate-fade-in [animation-delay:0.3s] opacity-0">
+            <div className="relative w-56 h-56 md:w-72 md:h-72 rounded-full overflow-hidden border-2 border-primary/30 glow-box">
+              <img
+                src={profileImg}
+                alt="Homiya Nowshin Ananna"
+                className="w-full h-full object-cover object-top"
+              />
             </div>
           </div>
+        </div>
+      </div>
         </div>
       </div>
 
