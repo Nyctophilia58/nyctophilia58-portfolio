@@ -1,15 +1,15 @@
-import { GitBranch, Linkedin as LinkedinIcon, Mail, ChevronDown } from "lucide-react";
+import { Mail, ChevronDown } from "lucide-react";
+import { GithubIcon, LinkedinIcon } from "./icons";
 
 const socials = [
-  { icon: Github, href: "https://github.com/ananna", label: "GitHub" },
-  { icon: Linkedin, href: "https://linkedin.com/in/ananna", label: "LinkedIn" },
-  { icon: Mail, href: "mailto:ananna@email.com", label: "Email" },
+  { icon: GithubIcon, href: "https://github.com/ananna", label: "GitHub" },
+  { icon: LinkedinIcon, href: "https://linkedin.com/in/ananna", label: "LinkedIn" },
+  { icon: () => <Mail size={22} />, href: "mailto:ananna@email.com", label: "Email" },
 ];
 
 const HeroSection = () => {
   return (
     <section className="min-h-screen flex items-center relative overflow-hidden">
-      {/* Background glow */}
       <div className="absolute top-1/4 -left-32 w-96 h-96 bg-primary/10 rounded-full blur-3xl" />
       <div className="absolute bottom-1/4 -right-32 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
 

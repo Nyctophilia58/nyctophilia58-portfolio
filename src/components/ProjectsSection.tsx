@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { ExternalLink, GitBranch } from "lucide-react";
+import { ExternalLink } from "lucide-react";
+import { GithubIcon } from "./icons";
 import { useInView } from "@/hooks/useInView";
 
 interface Project {
@@ -78,7 +79,6 @@ const ProjectsSection = () => {
         </h2>
         <div className="w-16 h-0.5 bg-primary/40 mb-8" />
 
-        {/* Filter */}
         <div className="flex flex-wrap gap-2 mb-10">
           {["All", ...allTechs].map((tech) => (
             <button
@@ -117,7 +117,7 @@ const ProjectsSection = () => {
                       className="text-muted-foreground hover:text-primary transition-colors"
                       aria-label={`${project.title} GitHub`}
                     >
-                      <Github size={18} />
+                      <GithubIcon size={18} />
                     </a>
                   )}
                   {project.live && (
