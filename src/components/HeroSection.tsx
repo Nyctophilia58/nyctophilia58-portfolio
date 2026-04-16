@@ -22,7 +22,7 @@ const HeroSection = () => {
             Homiya Nowshin Ananna
           </h1>
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-muted-foreground mb-6 animate-fade-in-up [animation-delay:0.2s] opacity-0">
-            Flutter Developer & UI/UX Enthusiast
+            Flutter Developer
           </h2>
           <p className="text-muted-foreground max-w-lg mb-8 leading-relaxed animate-fade-in-up [animation-delay:0.3s] opacity-0">
             I build beautiful, performant cross-platform mobile applications with Flutter.
