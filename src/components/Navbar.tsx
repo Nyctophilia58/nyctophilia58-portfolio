@@ -2,10 +2,11 @@ import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 
 const navLinks = [
+  { label: "Home", href: "#" },
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
-  { label: "Contact", href: "#contact" },
+  { label: "Testimonials", href: "#testimonials" },
 ];
 
 const Navbar = () => {
@@ -21,12 +22,12 @@ const Navbar = () => {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? "glass shadow-lg" : "bg-transparent"
+        scrolled ? "bg-card/95 backdrop-blur-lg shadow-sm border-b border-border" : "bg-transparent"
       }`}
     >
       <div className="section-container flex items-center justify-between h-16">
-        <a href="#" className="text-lg font-bold text-primary glow-text">
-          &lt;Ananna /&gt;
+        <a href="#" className="text-lg font-bold text-foreground">
+          <span className="text-primary">⟨</span>Ananna<span className="text-primary"> /⟩</span>
         </a>
 
         {/* Desktop */}
@@ -35,17 +36,16 @@ const Navbar = () => {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm text-muted-foreground hover:text-primary transition-colors duration-200"
+              className="text-sm text-muted-foreground hover:text-foreground transition-colors duration-200"
             >
               {link.label}
             </a>
           ))}
           <a
-            href="/cv.pdf"
-            download
-            className="px-4 py-2 rounded-lg border border-primary text-primary text-sm font-medium hover:bg-primary hover:text-primary-foreground transition-all duration-200"
+            href="#contact"
+            className="px-5 py-2.5 rounded-full bg-primary text-primary-foreground text-sm font-medium hover:bg-primary/90 transition-all duration-200"
           >
-            Download CV
+            Contact
           </a>
         </div>
 
@@ -61,24 +61,24 @@ const Navbar = () => {
 
       {/* Mobile menu */}
       {mobileOpen && (
-        <div className="md:hidden glass border-t border-border animate-fade-in">
+        <div className="md:hidden bg-card/95 backdrop-blur-lg border-t border-border animate-fade-in">
           <div className="section-container py-4 flex flex-col gap-4">
             {navLinks.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
                 onClick={() => setMobileOpen(false)}
-                className="text-muted-foreground hover:text-primary transition-colors"
+                className="text-muted-foreground hover:text-foreground transition-colors"
               >
                 {link.label}
               </a>
             ))}
             <a
-              href="/cv.pdf"
-              download
-              className="px-4 py-2 rounded-lg border border-primary text-primary text-sm font-medium text-center hover:bg-primary hover:text-primary-foreground transition-all"
+              href="#contact"
+              onClick={() => setMobileOpen(false)}
+              className="px-5 py-2.5 rounded-full bg-primary text-primary-foreground text-sm font-medium text-center hover:bg-primary/90 transition-all"
             >
-              Download CV
+              Contact
             </a>
           </div>
         </div>
