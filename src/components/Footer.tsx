@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, Heart } from "lucide-react";
+import { GitBranch, Linkedin as LinkedinIcon, Mail, Heart } from "lucide-react";
 
 const socials = [
   { icon: Github, href: "https://github.com/ananna", label: "GitHub" },

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ExternalLink, Github } from "lucide-react";
+import { ExternalLink, GitBranch } from "lucide-react";
 import { useInView } from "@/hooks/useInView";
 
 interface Project {
