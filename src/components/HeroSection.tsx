@@ -18,7 +18,7 @@ const HeroSection = () => {
           <p className="text-primary font-medium mb-4 animate-fade-in-up">
             Hi, my name is
           </p>
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-foreground mb-3 animate-fade-in-up [animation-delay:0.1s] opacity-0">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-foreground mb-3 animate-fade-in-up [animation-delay:0.1s] opacity-0 whitespace-nowrap">
             Homiya Nowshin Ananna
           </h1>
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-muted-foreground mb-6 animate-fade-in-up [animation-delay:0.2s] opacity-0">
