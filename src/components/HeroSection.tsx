@@ -3,8 +3,8 @@ import { GithubIcon, LinkedinIcon } from "./icons";
 
 const socials = [
   { icon: GithubIcon, href: "https://github.com/Nyctophilia58", label: "GitHub" },
-  { icon: LinkedinIcon, href: "https://linkedin.com/in/ananna", label: "LinkedIn" },
-  { icon: () => <Mail size={22} />, href: "mailto:ananna@email.com", label: "Email" },
+  { icon: LinkedinIcon, href: "https://www.linkedin.com/in/homiya-nowshin-b29440398/", label: "LinkedIn" },
+  { icon: () => <Mail size={22} />, href: "mailto:nowtechdev@gmail.com", label: "Email" },
 ];
 
 const HeroSection = () => {
