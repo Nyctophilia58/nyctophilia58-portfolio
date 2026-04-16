@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ExternalLink, ArrowRight } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import { GithubIcon } from "./icons";
 import { useInView } from "@/hooks/useInView";
 
@@ -70,29 +70,24 @@ const ProjectsSection = () => {
   return (
     <section id="projects" className="py-24">
       <div className="section-container" ref={ref}>
-        <div className="flex items-center gap-2 mb-3">
-          <span className="text-primary text-sm font-medium">✦ Portfolio</span>
-        </div>
         <h2
-          className={`text-3xl sm:text-4xl font-bold mb-3 transition-all duration-700 ${
+          className={`text-3xl font-bold mb-2 transition-all duration-700 ${
             isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
-          Featured <span className="font-serif italic text-primary">Projects</span>
+          <span className="text-primary">03.</span> Projects
         </h2>
-        <p className="text-muted-foreground mb-8 max-w-xl">
-          A selection of projects showcasing my expertise in Flutter development and mobile architecture.
-        </p>
+        <div className="w-16 h-0.5 bg-primary/40 mb-8" />
 
         <div className="flex flex-wrap gap-2 mb-10">
           {["All", ...allTechs].map((tech) => (
             <button
               key={tech}
               onClick={() => setFilter(tech)}
-              className={`px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 ${
+              className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-all duration-200 ${
                 filter === tech
                   ? "bg-primary text-primary-foreground"
-                  : "bg-secondary text-muted-foreground hover:text-foreground border border-border"
+                  : "bg-secondary text-secondary-foreground hover:bg-primary/20"
               }`}
             >
               {tech}
@@ -104,10 +99,10 @@ const ProjectsSection = () => {
           {filtered.map((project, i) => (
             <div
               key={project.title}
-              className={`group bg-card rounded-2xl p-6 border border-border hover:border-primary/30 hover:shadow-lg hover:shadow-primary/5 hover:-translate-y-1 transition-all duration-500 ${
+              className={`glass rounded-2xl p-6 group hover:glow-box hover:-translate-y-1 transition-all duration-500 ${
                 isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
-              style={{ transitionDelay: `${i * 80 + 100}ms` }}
+              style={{ transitionDelay: `${i * 100 + 200}ms` }}
             >
               <div className="flex items-start justify-between mb-4">
                 <h3 className="text-foreground font-semibold text-lg group-hover:text-primary transition-colors">
@@ -138,27 +133,19 @@ const ProjectsSection = () => {
                   )}
                 </div>
               </div>
-              <p className="text-muted-foreground text-sm mb-5 leading-relaxed">
+              <p className="text-muted-foreground text-sm mb-4 leading-relaxed">
                 {project.description}
               </p>
-              <div className="flex flex-wrap gap-2 mb-4">
+              <div className="flex flex-wrap gap-2">
                 {project.tech.map((t) => (
                   <span
                     key={t}
-                    className="px-3 py-1 rounded-full bg-secondary text-muted-foreground text-xs font-medium"
+                    className="text-xs text-primary/80 font-mono"
                   >
                     {t}
                   </span>
                 ))}
               </div>
-              <a
-                href={project.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-primary text-sm font-medium hover:gap-2 transition-all"
-              >
-                View Project <ArrowRight size={14} />
-              </a>
             </div>
           ))}
         </div>
