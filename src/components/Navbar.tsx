@@ -26,7 +26,7 @@ const Navbar = () => {
       }`}
     >
       <div className="section-container flex items-center justify-between h-16">
-        <a href="#" className="text-lg font-bold text-foreground">
+        <a href="#" className={`text-lg font-bold transition-colors duration-300 ${scrolled ? "text-foreground" : "text-white"}`}>
           <span className="text-primary">⟨</span>Ananna<span className="text-primary"> /⟩</span>
         </a>
 
@@ -36,7 +36,11 @@ const Navbar = () => {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm text-muted-foreground hover:text-foreground transition-colors duration-200"
+              className={`text-sm transition-colors duration-200 ${
+                scrolled
+                  ? "text-muted-foreground hover:text-foreground"
+                  : "text-white/70 hover:text-white"
+              }`}
             >
               {link.label}
             </a>
