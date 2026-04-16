@@ -11,7 +11,7 @@ const AboutSection = () => {
             isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
-          <span className="text-primary">01.</span> About Me
+          <span className="text-primary">About Me </span>
         </h2>
         <div className="w-16 h-0.5 bg-primary/40 mb-10" />
 
@@ -47,7 +47,7 @@ const AboutSection = () => {
                 "🎨 UI/UX Enthusiast",
                 "🔥 Firebase & REST APIs",
                 "🌍 Open Source Contributor",
-                "📍 Based in Bangladesh",
+                "📍 Based in Dhaka, Bangladesh",
               ].map((fact) => (
                 <li key={fact} className="flex items-center gap-2">
                   {fact}

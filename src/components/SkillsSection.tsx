@@ -11,11 +11,11 @@ const skillCategories = [
   },
   {
     title: "Backend & APIs",
-    skills: ["Firebase", "REST APIs", "GraphQL", "Node.js"],
+    skills: ["Firebase", "REST APIs", "Django", "PostgreSQL"],
   },
   {
     title: "Tools & Others",
-    skills: ["Git", "Figma", "VS Code", "CI/CD"],
+    skills: ["Git", "VS Code", "CI/CD"],
   },
 ];
 
@@ -30,7 +30,7 @@ const SkillsSection = () => {
             isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
-          <span className="text-primary">02.</span> Skills & Technologies
+          <span className="text-primary">Skills & Technologies</span>
         </h2>
         <div className="w-16 h-0.5 bg-primary/40 mb-10" />
 

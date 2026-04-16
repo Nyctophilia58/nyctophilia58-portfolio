@@ -13,46 +13,48 @@ interface Project {
 
 const projects: Project[] = [
   {
-    title: "E-Commerce App",
+    title: "TaskForge – Full Stack Task Management Platform",
     description:
-      "A full-featured shopping app with product browsing, cart management, secure checkout, and order tracking built with Flutter and Firebase.",
-    tech: ["Flutter", "Firebase", "Provider", "Stripe"],
-    github: "https://github.com/ananna",
+      "A full-stack task management system with Flutter frontend, FastAPI backend, and PostgreSQL database. Features role-based access (Buyer, Developer, Admin), secure JWT authentication, real-time updates using Riverpod, file handling, and an admin analytics dashboard with data visualization.",
+    tech: ["Flutter", "FastAPI", "PostgreSQL", "Riverpod", "JWT"],
+    github: "https://github.com/Nyctophilia58/TaskForge",
+    featured: true,
   },
   {
-    title: "Weather Dashboard",
+    title: "Bangla Unit & Currency Converter",
     description:
-      "Real-time weather application with beautiful animations, location-based forecasts, and a 7-day forecast view using OpenWeather API.",
-    tech: ["Flutter", "Dart", "REST API", "GetX"],
-    github: "https://github.com/ananna",
+      "A bilingual (Bangla/English) mobile app published on Google Play featuring real-time currency conversion via REST APIs, offline caching, and AdMob monetization with a modular architecture.",
+    tech: ["Flutter", "REST API", "Caching", "AdMob"],
+    github: "https://github.com/Nyctophilia58/bangla_unit_currency_converter",
+    featured: true,
   },
   {
-    title: "Task Manager",
+    title: "Snadders – Multiplayer Game",
     description:
-      "Productivity app with task categorization, reminders, progress tracking, and cloud sync powered by Firebase Firestore.",
-    tech: ["Flutter", "Firebase", "BLoC", "Hive"],
-    github: "https://github.com/ananna",
+      "A polished snakes and ladders game with local and online multiplayer modes, custom animations, and a responsive game board with smooth UX and integrated analytics.",
+    tech: ["Flutter", "Animations", "Game Logic", "UI/UX"],
+    github: "https://github.com/Nyctophilia58/snadders",
   },
   {
     title: "Chat Application",
     description:
-      "Real-time messaging app with image sharing, typing indicators, read receipts, and push notifications.",
-    tech: ["Flutter", "Firebase", "Riverpod", "FCM"],
-    github: "https://github.com/ananna",
+      "Real-time messaging app with image sharing, typing indicators, read receipts, and push notifications using Firebase backend services.",
+    tech: ["Flutter", "Firebase", "FCM", "Real-time"],
+    github: "https://github.com/Nyctophilia58/chat_app",
   },
   {
-    title: "Fitness Tracker",
+    title: "E-Commerce App",
     description:
-      "Health and fitness app with workout logging, step counting, calorie tracking, and visual progress charts.",
-    tech: ["Flutter", "Dart", "SQLite", "Charts"],
-    github: "https://github.com/ananna",
+      "Modern shopping application with product browsing, cart system, and clean UI focused on responsive design and smooth user experience.",
+    tech: ["Flutter", "State Management", "UI/UX"],
+    github: "https://github.com/Nyctophilia58/Ecommerce_App",
   },
   {
-    title: "Recipe Finder",
+    title: "Expense Tracker",
     description:
-      "Recipe discovery app with search, filtering by ingredients, bookmarks, and step-by-step cooking instructions.",
-    tech: ["Flutter", "REST API", "Provider", "Figma"],
-    github: "https://github.com/ananna",
+      "Personal finance app for tracking expenses, visualizing spending patterns, and managing budgets with a clean and intuitive interface.",
+    tech: ["Flutter", "Charts", "Local Storage"],
+    github: "https://github.com/Nyctophilia58/expense_tracker",
   },
 ];
 
@@ -75,7 +77,7 @@ const ProjectsSection = () => {
             isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
-          <span className="text-primary">03.</span> Projects
+          <span className="text-primary">Projects</span>
         </h2>
         <div className="w-16 h-0.5 bg-primary/40 mb-8" />
 

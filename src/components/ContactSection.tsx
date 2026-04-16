@@ -36,7 +36,7 @@ const ContactSection = () => {
             isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
-          <span className="text-primary">04.</span> Get In Touch
+          <span className="text-primary">Get In Touch</span>
         </h2>
         <div className="w-16 h-0.5 bg-primary/40 mb-6 mx-auto" />
         <p

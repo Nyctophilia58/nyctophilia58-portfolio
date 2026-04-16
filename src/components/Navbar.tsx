@@ -26,7 +26,7 @@ const Navbar = () => {
     >
       <div className="section-container flex items-center justify-between h-16">
         <a href="#" className="text-lg font-bold text-primary glow-text">
-          &lt;Ananna /&gt;
+          &lt;Nowshin /&gt;
         </a>
 
         {/* Desktop */}
@@ -41,7 +41,7 @@ const Navbar = () => {
             </a>
           ))}
           <a
-            href="/cv.pdf"
+            href="/Homiya_Nowshin_Ananna_CV.pdf"
             download
             className="px-4 py-2 rounded-lg border border-primary text-primary text-sm font-medium hover:bg-primary hover:text-primary-foreground transition-all duration-200"
           >
