@@ -20,11 +20,12 @@ const ContactSection = () => {
       return;
     }
     setSending(true);
-    setTimeout(() => {
-      setSending(false);
-      setForm({ name: "", email: "", message: "" });
-      toast({ title: "Message sent!", description: "Thanks for reaching out. I'll get back to you soon." });
-    }, 1000);
+    const subject = encodeURIComponent(`Portfolio Contact from ${form.name}`);
+    const body = encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\n\n${form.message}`);
+    window.open(`mailto:nowtechdev@gmail.com?subject=${subject}&body=${body}`, "_blank");
+    setSending(false);
+    setForm({ name: "", email: "", message: "" });
+    toast({ title: "Message sent!", description: "Your email client should open shortly." });
   };
 
   return (
