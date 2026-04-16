@@ -26,7 +26,7 @@ const Navbar = () => {
       }`}
     >
       <div className="section-container flex items-center justify-between h-16">
-        <a href="#" className="text-lg font-bold text-foreground">
+        <a href="#" className={`text-lg font-bold transition-colors duration-300 ${scrolled ? "text-foreground" : "text-white"}`}>
           <span className="text-primary">⟨</span>Ananna<span className="text-primary"> /⟩</span>
         </a>
 
